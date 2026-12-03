@@ -12,8 +12,10 @@ set_site_information(
     author="Matthew Li",
     description="",
     sources=["https://pypi.org/project/molmass/", "https://drafter-edu.github.io/drafter/"],
-    planning=["CS1 Final Project 1_ Design.docx", "CS1 Final Project 0_ Pick a Problem.docx"],
-    links=["https://github.com/mattli-26/Stoichiometry-Calculator"]
+    planning=["CS1 Final Project 1_ Design.docx", "CS1 Final Project 0_ Pick a Problem.docx",
+              "CS1 Final Project 3_ Feedback.docx", "CS1 Final Project 4_ Update.docx"],
+    links=["https://github.com/mattli-26/Stoichiometry-Calculator",
+           "https://drive.google.com/file/d/1A7DG48XofhYFDaGc5Cb6ospSRl-jN7Nx/view?usp=drive_link"]
 )
 hide_debug_information()
 set_website_framed(False)
